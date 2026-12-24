@@ -1,5 +1,7 @@
 # AutoShutDown
 
+[English](README.md) | [فارسی](README.fa.md)
+
 AutoShutDown is a lightweight Windows desktop app for scheduling a power action by countdown or by time of day. It uses a compact dark interface and Windows-native power controls.
 
 ## Features

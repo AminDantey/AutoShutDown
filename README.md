@@ -4,7 +4,7 @@
 
 AutoShutDown is a lightweight Windows desktop app for scheduling a power action by countdown or by time of day. It uses a compact dark interface and Windows-native power controls.
 
-### For easy installation and use
+## For easy installation and use
 
 Download the executable file `AutoShutDown.exe` from the [Releases](https://github.com/AminDantey/AutoShutDown/releases/latest) section. No Python installation is required to run this version.
 
